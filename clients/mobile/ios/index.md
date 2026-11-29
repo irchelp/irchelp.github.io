@@ -51,3 +51,15 @@ message history, and synchronization between multiple clients
 
 As IRCCloud essentially works as an IRC proxy, it's able to work around the iOS
 platform restrictions on background data - if you have a paid account with them.
+
+## Nickline
+[Nickline](https://nickline.lobbykit.net/) is a free IRC client for iPhone and iPad
+([App Store](https://apps.apple.com/app/id6813918722)). It supports TLS, SASL
+(PLAIN, SCRAM-SHA-256 and certificate-based EXTERNAL), and IRCv3 features such as
+chat history, read markers, replies, reactions and typing indicators.
+
+Nickline works around the background restrictions described above through your
+own bouncer rather than a hosted service: it has built-in setup for
+[soju](https://soju.im/) and ZNC, and it can deliver mention and private message
+alerts through IRCv3 Web Push on compatible bouncers or ZNC's push module.
+Without a bouncer, it disconnects when iOS suspends it, like other clients.
